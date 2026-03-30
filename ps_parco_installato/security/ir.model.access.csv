@@ -1,0 +1,10 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_ps_product_user,ps.product user,model_ps_product,,1,0,0,0
+access_ps_product_manager,ps.product manager,model_ps_product,base.group_system,1,1,1,1
+access_ps_product_module_user,ps.product.module user,model_ps_product_module,,1,0,0,0
+access_ps_product_module_manager,ps.product.module manager,model_ps_product_module,base.group_system,1,1,1,1
+access_ps_installation_user,ps.installation user,model_ps_installation,,1,1,1,0
+access_ps_installation_manager,ps.installation manager,model_ps_installation,base.group_system,1,1,1,1
+access_ps_installation_module_user,ps.installation.module user,model_ps_installation_module,,1,1,1,0
+access_ps_installation_module_manager,ps.installation.module manager,model_ps_installation_module,base.group_system,1,1,1,1
+access_ps_gap_analysis_wizard,ps.gap.analysis.wizard,model_ps_gap_analysis_wizard,,1,1,1,1
